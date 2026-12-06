@@ -82,13 +82,13 @@ At 512 × 512, 40 of the 52 new pairs passed the resize and duplicate checks. Th
 
 The shared contour-fill routine tests a local closing operation separately on each connected stroke. It can bridge short breaks of up to four pixels on the extraction grid, then fills the newly enclosed region. This step cannot join distinct stroke components. Wider openings and marks without a recoverable loop can remain stroke-only. Group A adds the small_contour_gap_repaired flag. The screenshot match report records the same flag for its source anchors.
 
-The gap-review reruns are group-a-gap-review and group-b-gap-review. Compare their previews with the source annotation before accepting an inferred interior. The existing group-a-pilot is preserved as the prior export.
+The two interim gap-review runs were superseded by the updated candidate and pilot folders. Use the current candidate previews to compare inferred fills with the source annotations.
 
 The pilot was subsequently updated in place with scripts/repair_pilot_contours.py. The fragmented-outline fill recovers enclosed space after connecting nearby pixel fragments, then restores the boundary scale. At 512 × 512 it changed 84 provisional masks. See contour_repairs.csv in group-a-pilot for the per-sample changes. Split assignments stayed the same, and validation and test mask checksums can differ from the earlier pilot. Remaining outlines without enough boundary evidence still need a corrected contour.
 
 ## Filled masks in the current folders
 
-The active candidate folders, both gap-review folders, and the pilot were updated in place. The fill algorithm connects nearby fragments and fills the area they enclose. If the boundary still has an opening, it can approximate a closed polygon around fragments that form a two-dimensional outline. Isolated marks do not supply a polygon. The fills are provisional inferences from the markup. Each updated run has an outline_repairs.csv file with mask checksums before and after the change. Candidate previews and unsigned review files were updated to match.
+The active candidate folders and the pilot contain the latest filled masks. The fill algorithm connects nearby fragments and fills the area they enclose. If the boundary still has an opening, it can approximate a closed polygon around fragments that form a two-dimensional outline. Isolated marks do not supply a polygon. The fills are provisional inferences from the markup. Each updated run has an outline_repairs.csv file with mask checksums before and after the change. Candidate previews and unsigned review files were updated to match.
 
 The native candidate masks use intensity values 0 and 255. The pilot masks contain class IDs 0 and 1, so a normal image viewer may display them as nearly black. Use the candidate previews to see the filled overlay. Reopen any image tab that still displays an earlier mask.
 

@@ -1,0 +1,82 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "APLICALR: Verify dataset",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/train_pilot.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "verify"
+      ]
+    },
+    {
+      "name": "APLICALR: Four-pair check",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/train_pilot.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "train",
+        "--smoke",
+        "--epochs",
+        "20",
+        "--output",
+        "${workspaceFolder}/results/${input:smokeRun}"
+      ]
+    },
+    {
+      "name": "APLICALR: Train pilot",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/train_pilot.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "train",
+        "--epochs",
+        "30",
+        "--output",
+        "${workspaceFolder}/results/${input:trainingRun}"
+      ]
+    },
+    {
+      "name": "APLICALR: Evaluate pilot",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/train_pilot.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "evaluate",
+        "--checkpoint",
+        "${workspaceFolder}/results/${input:trainingRun}/best.pt",
+        "--output",
+        "${workspaceFolder}/results/${input:evaluationRun}"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "smokeRun",
+      "type": "promptString",
+      "description": "New folder name under results",
+      "default": "smoke"
+    },
+    {
+      "id": "trainingRun",
+      "type": "promptString",
+      "description": "Training folder name under results",
+      "default": "pilot"
+    },
+    {
+      "id": "evaluationRun",
+      "type": "promptString",
+      "description": "New evaluation folder name under results",
+      "default": "test"
+    }
+  ]
+}

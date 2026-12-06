@@ -1,10 +1,10 @@
 # APLICALR first U-Net pilot
 
-This package includes 156 training, 18 validation and 19 test pairs at 512 × 512. The masks use 0 for background and 1 for nerve. The test frames all come from Image012. Source videos stay in one split and patient overlap is unknown. Use your university-approved location and transfer method for this ultrasound dataset.
+The pilot dataset includes 156 training, 18 validation and 19 test pairs at 512 × 512. The masks use 0 for background and 1 for nerve. The test frames all come from Image012. Source videos stay in one split and patient overlap is unknown. Use your university-approved location and transfer method for this ultrasound dataset.
 
 ## 1. Set up the lab PC
 
-Extract the ZIP and open a terminal in the extracted folder. Use Python 3.11 or later. These example commands are for Windows PowerShell.
+Open the project folder in VS Code. Put the copied group-a-pilot folder under data/06_dataset/runs/ or install it from a mounted Drive folder using python scripts/install_pilot_data.py followed by the Drive folder path. Open a terminal in the project folder. Use Python 3.11 or later. These example commands are for Windows PowerShell.
 
     py -3 -m venv .venv
     .\.venv\Scripts\Activate.ps1
