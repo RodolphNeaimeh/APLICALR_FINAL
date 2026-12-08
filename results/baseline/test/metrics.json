@@ -1,0 +1,8 @@
+{
+  "loss": 1.1838026674170243,
+  "dice": 0.30566518636126266,
+  "iou": 0.1837310414565237,
+  "scope": "held-out video Image012",
+  "samples": 19,
+  "checkpoint_epoch": 29
+}

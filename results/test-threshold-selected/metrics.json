@@ -1,0 +1,15 @@
+{
+  "checkpoint_epoch": 29,
+  "manifest_sha256": "99fed49329b06c813f93bd0026940bf658a6200b0ba433710bb063ba92af5f7a",
+  "trainable_parameters": 482449,
+  "device": "cuda",
+  "torch_version": "2.7.1+cu128",
+  "scope": "held-out video Image012",
+  "threshold": 0.2,
+  "samples": 19,
+  "dice": 0.3375876941036948,
+  "iou": 0.20651783585390993,
+  "precision": 0.8226522056725115,
+  "recall": 0.21838504428406366,
+  "area_ratio": 0.27018556866836974
+}

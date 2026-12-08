@@ -1,0 +1,48 @@
+{
+  "checkpoint_epoch": 29,
+  "manifest_sha256": "99fed49329b06c813f93bd0026940bf658a6200b0ba433710bb063ba92af5f7a",
+  "trainable_parameters": 482449,
+  "device": "cuda",
+  "torch_version": "2.7.1+cu128",
+  "scope": "validation video Image010",
+  "selected_threshold": 0.2,
+  "selection_rule": "Highest mean frame Dice, with ties going to the higher threshold",
+  "thresholds": [
+    {
+      "threshold": 0.2,
+      "samples": 18,
+      "dice": 0.42382824722880935,
+      "iou": 0.270444009105321,
+      "precision": 0.34079162879056385,
+      "recall": 0.5801358982926199,
+      "area_ratio": 1.7711026526751195
+    },
+    {
+      "threshold": 0.3,
+      "samples": 18,
+      "dice": 0.4229391733871098,
+      "iou": 0.2697396518954889,
+      "precision": 0.345640744546966,
+      "recall": 0.5642164617646447,
+      "area_ratio": 1.6988894362010891
+    },
+    {
+      "threshold": 0.4,
+      "samples": 18,
+      "dice": 0.4217849893513376,
+      "iou": 0.26884461917218166,
+      "precision": 0.349457543924119,
+      "recall": 0.550973970308055,
+      "area_ratio": 1.6415098324155382
+    },
+    {
+      "threshold": 0.5,
+      "samples": 18,
+      "dice": 0.4204428126715674,
+      "iou": 0.2678089362892122,
+      "precision": 0.3531741180508141,
+      "recall": 0.5379900646033489,
+      "area_ratio": 1.5858283386035308
+    }
+  ]
+}
